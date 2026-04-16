@@ -16,6 +16,13 @@ class Point:
         turtle.penup()
         turtle.goto(newx,newy)
         turtle.dot(10)
+    def multiply(self,another_point):
+        newx = self.x * another_point.x
+        newy = self.x * another_point.y
+        turtle.penup()
+        turtle.goto(newx,newy)
+        turtle.dot(10)
+    
 
 
 point1 = Point(0,0)
@@ -27,5 +34,6 @@ point2.draw()
 point3.draw()
 point4.draw()
 point2.add(point3)
+point2.multiply(point3)
 
 turtle.exitonclick()
